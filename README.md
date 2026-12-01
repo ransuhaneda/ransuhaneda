@@ -64,10 +64,10 @@
 ###
 
 <div align="center">
-    Monday, November 30 at 2:51 PM 
+    Tuesday, December 1 at 9:21 AM 
     <p>
-        Currently, the weather is: <b> 29°C, <i>Overcast</i></b>
+        Currently, the weather is: <b> °C, <i></i></b>
         </br>
-        Today, the sun rises at <b>06:04 AM</b> and sets at <b>05:24 PM</b>.
+        Today, the sun rises at <b></b> and sets at <b></b>.
     </p>
 </div>
