@@ -64,10 +64,10 @@
 ###
 
 <div align="center">
-    Tuesday, December 1 at 9:21 AM 
+    Wednesday, December 2 at 9:32 AM 
     <p>
-        Currently, the weather is: <b> °C, <i></i></b>
+        Currently, the weather is: <b> 29°C, <i>Mainly clear</i></b>
         </br>
-        Today, the sun rises at <b></b> and sets at <b></b>.
+        Today, the sun rises at <b>06:05 AM</b> and sets at <b>05:24 PM</b>.
     </p>
 </div>
