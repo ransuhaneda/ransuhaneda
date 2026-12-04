@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Thursday, December 3 at 2:31 PM 
+    Friday, December 4 at 3:35 PM 
     <p>
-        Currently, the weather is: <b> 31°C, <i>Overcast</i></b>
+        Currently, the weather is: <b> 31°C, <i>Partly cloudy</i></b>
         </br>
         Today, the sun rises at <b>06:06 AM</b> and sets at <b>05:25 PM</b>.
     </p>
