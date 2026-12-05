@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Saturday, December 5 at 2:36 PM 
+    Sunday, December 6 at 4:00 AM 
     <p>
-        Currently, the weather is: <b> 32°C, <i>Overcast</i></b>
+        Currently, the weather is: <b> 26°C, <i>Overcast</i></b>
         </br>
         Today, the sun rises at <b>06:07 AM</b> and sets at <b>05:25 PM</b>.
     </p>
