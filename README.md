@@ -64,10 +64,10 @@
 ###
 
 <div align="center">
-    Sunday, December 6 at 2:22 PM 
+    Monday, December 7 at 3:59 AM 
     <p>
-        Currently, the weather is: <b> 33°C, <i>Overcast</i></b>
+        Currently, the weather is: <b> 25°C, <i>Partly cloudy</i></b>
         </br>
-        Today, the sun rises at <b>06:07 AM</b> and sets at <b>05:25 PM</b>.
+        Today, the sun rises at <b>06:08 AM</b> and sets at <b>05:25 PM</b>.
     </p>
 </div>
