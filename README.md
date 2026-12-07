@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Monday, December 7 at 3:59 AM 
+    Monday, December 7 at 2:51 PM 
     <p>
-        Currently, the weather is: <b> 25°C, <i>Partly cloudy</i></b>
+        Currently, the weather is: <b> 34°C, <i>Light drizzle</i></b>
         </br>
         Today, the sun rises at <b>06:08 AM</b> and sets at <b>05:25 PM</b>.
     </p>
