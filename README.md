@@ -64,10 +64,10 @@
 ###
 
 <div align="center">
-    Monday, December 7 at 2:51 PM 
+    Tuesday, December 8 at 9:30 AM 
     <p>
-        Currently, the weather is: <b> 34°C, <i>Light drizzle</i></b>
+        Currently, the weather is: <b> 30°C, <i>Partly cloudy</i></b>
         </br>
-        Today, the sun rises at <b>06:08 AM</b> and sets at <b>05:25 PM</b>.
+        Today, the sun rises at <b>06:08 AM</b> and sets at <b>05:26 PM</b>.
     </p>
 </div>
