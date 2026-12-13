@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Sunday, December 13 at 5:44 AM 
+    Sunday, December 13 at 8:11 PM 
     <p>
-        Currently, the weather is: <b> 26°C, <i>Mainly clear</i></b>
+        Currently, the weather is: <b> 30°C, <i>Clear sky</i></b>
         </br>
         Today, the sun rises at <b>06:11 AM</b> and sets at <b>05:28 PM</b>.
     </p>
