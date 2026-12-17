@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Thursday, December 17 at 7:50 AM 
+    Thursday, December 17 at 1:00 PM 
     <p>
-        Currently, the weather is: <b> 27°C, <i>Clear sky</i></b>
+        Currently, the weather is: <b> 33°C, <i>Dense drizzle</i></b>
         </br>
         Today, the sun rises at <b>06:13 AM</b> and sets at <b>05:29 PM</b>.
     </p>
