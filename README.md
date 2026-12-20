@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Sunday, December 20 at 12:00 PM 
+    Sunday, December 20 at 7:45 PM 
     <p>
-        Currently, the weather is: <b> 34°C, <i>Clear sky</i></b>
+        Currently, the weather is: <b> 30°C, <i>Clear sky</i></b>
         </br>
         Today, the sun rises at <b>06:15 AM</b> and sets at <b>05:31 PM</b>.
     </p>
