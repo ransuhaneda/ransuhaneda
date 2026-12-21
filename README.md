@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Monday, December 21 at 12:33 PM 
+    Monday, December 21 at 10:31 PM 
     <p>
-        Currently, the weather is: <b> 30°C, <i>Light drizzle</i></b>
+        Currently, the weather is: <b> 25°C, <i>Light drizzle</i></b>
         </br>
         Today, the sun rises at <b>06:15 AM</b> and sets at <b>05:31 PM</b>.
     </p>
