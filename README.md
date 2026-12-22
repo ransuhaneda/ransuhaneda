@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Tuesday, December 22 at 8:09 AM 
+    Tuesday, December 22 at 9:39 PM 
     <p>
-        Currently, the weather is: <b> 27°C, <i>Mainly clear</i></b>
+        Currently, the weather is: <b> 27°C, <i>Overcast</i></b>
         </br>
         Today, the sun rises at <b>06:16 AM</b> and sets at <b>05:32 PM</b>.
     </p>
