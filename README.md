@@ -64,10 +64,10 @@
 ###
 
 <div align="center">
-    Wednesday, December 23 at 9:17 PM 
+    Thursday, December 24 at 6:39 AM 
     <p>
-        Currently, the weather is: <b> 28°C, <i>Partly cloudy</i></b>
+        Currently, the weather is: <b> 26°C, <i>Overcast</i></b>
         </br>
-        Today, the sun rises at <b>06:16 AM</b> and sets at <b>05:32 PM</b>.
+        Today, the sun rises at <b>06:17 AM</b> and sets at <b>05:33 PM</b>.
     </p>
 </div>
