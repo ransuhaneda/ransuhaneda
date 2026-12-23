@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Wednesday, December 23 at 1:11 PM 
+    Wednesday, December 23 at 9:17 PM 
     <p>
-        Currently, the weather is: <b> 33°C, <i>Light drizzle</i></b>
+        Currently, the weather is: <b> 28°C, <i>Partly cloudy</i></b>
         </br>
         Today, the sun rises at <b>06:16 AM</b> and sets at <b>05:32 PM</b>.
     </p>
