@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Friday, December 25 at 1:00 PM 
+    Friday, December 25 at 9:15 PM 
     <p>
-        Currently, the weather is: <b> 34°C, <i>Overcast</i></b>
+        Currently, the weather is: <b> 28°C, <i>Mainly clear</i></b>
         </br>
         Today, the sun rises at <b>06:17 AM</b> and sets at <b>05:33 PM</b>.
     </p>
