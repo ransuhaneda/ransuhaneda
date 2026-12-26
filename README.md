@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Saturday, December 26 at 8:36 PM 
+    Sunday, December 27 at 5:29 AM 
     <p>
-        Currently, the weather is: <b> 28°C, <i>Partly cloudy</i></b>
+        Currently, the weather is: <b> 26°C, <i>Moderate drizzle</i></b>
         </br>
         Today, the sun rises at <b>06:18 AM</b> and sets at <b>05:34 PM</b>.
     </p>
