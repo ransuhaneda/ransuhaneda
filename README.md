@@ -64,9 +64,9 @@
 ###
 
 <div align="center">
-    Sunday, December 27 at 12:48 PM 
+    Sunday, December 27 at 8:48 PM 
     <p>
-        Currently, the weather is: <b> 30°C, <i>Partly cloudy</i></b>
+        Currently, the weather is: <b> 26°C, <i>Partly cloudy</i></b>
         </br>
         Today, the sun rises at <b>06:18 AM</b> and sets at <b>05:34 PM</b>.
     </p>
